@@ -1,0 +1,6 @@
+echo target/ > .gitignore
+echo *.class >> .gitignore
+echo *.jar >> .gitignore
+echo *.log >> .gitignore
+echo *.exe >> .gitignore
+echo .DS_Store >> .gitignore
